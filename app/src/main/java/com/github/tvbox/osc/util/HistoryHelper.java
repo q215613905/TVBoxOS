@@ -4,8 +4,12 @@ import com.orhanobut.hawk.Hawk;
 import java.util.ArrayList;
 
 public class HistoryHelper {
-    private static final Integer[] hisNumArray = {30,50,100};
+    private static final Integer[] hisNumArray = {30, 50, 100, 200, 500};
     private static final String API_LINE_SPLIT = "\t";
+
+    public static int getHistoryOptionCount() {
+        return hisNumArray.length;
+    }
 
     public static String getHistoryNumName(int index){
         Integer value = getHisNum(index);
